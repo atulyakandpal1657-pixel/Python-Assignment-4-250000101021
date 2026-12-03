@@ -2,11 +2,11 @@
 
 import os
 os.makedirs("student_package", exist_ok=True)
-with open("student_package/__init__.py", "w", encoding="utf-8") as f: 
+with open("student_package/__init__.py", "w") as f: 
     f.write("")
-with open("student_package/arithmetic.py", "w", encoding="utf-8") as f:
+with open("student_package/arithmetic.py", "w") as f:
     f.write("def add(a, b): return a + b\n")
-with open("student_package/greeting.py", "w", encoding="utf-8") as f:
+with open("student_package/greeting.py", "w") as f:
     f.write('def greet(name): return "Hello, " + name\n')
 from student_package.arithmetic import add
 from student_package.greeting import greet
