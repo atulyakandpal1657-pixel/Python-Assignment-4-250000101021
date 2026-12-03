@@ -7,7 +7,7 @@ def divide(a, b):
     if b == 0: raise ZeroDivisionError("Cannot divide by zero")
     return a/b
 """
-with open("calculator_module.py", "w", encoding="utf-8") as file:
+with open("calculator_module.py", "w") as file:
     file.write(module_code)
 import calculator_module as calc
 print(calc.add(8, 4), calc.subtract(8, 4), calc.multiply(8, 4), calc.divide(8, 4))
